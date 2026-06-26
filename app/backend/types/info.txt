@@ -1,0 +1,9 @@
+Interfaces e tipos.
+
+Exemplo:
+
+CreateProductDTO
+
+UpdateProductDTO
+
+AuthenticatedRequest

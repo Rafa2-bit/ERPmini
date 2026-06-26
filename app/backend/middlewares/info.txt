@@ -1,0 +1,23 @@
+Executam antes do Controller.
+
+Exemplo:
+
+AuthMiddleware
+
+Verifica JWT.
+
+Authorization: Bearer token
+RoleMiddleware
+
+Verifica permissões:
+
+ADMIN
+MANAGER
+EMPLOYEE
+TenantMiddleware
+
+Garante isolamento das empresas:
+
+Empresa A
+não vê
+dados da Empresa B

@@ -1,0 +1,26 @@
+Toda regra de negócio fica aqui.
+
+Exemplo:
+
+Criar produto:
+
+create(data) {
+
+    verificarSkuDuplicado()
+
+    verificarCategoriaExiste()
+
+    calcularMargem()
+
+    salvarProduto()
+}
+
+Os Services:
+
+- validam regras;
+
+- fazem cálculos;
+
+- chamam repositories;
+
+- lançam exceções.

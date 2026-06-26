@@ -1,0 +1,13 @@
+Funções reutilizáveis.
+
+Exemplos:
+
+formatCurrency()
+
+generateSKU()
+
+hashPassword()
+
+removeSpecialChars()
+
+São funções sem estado.

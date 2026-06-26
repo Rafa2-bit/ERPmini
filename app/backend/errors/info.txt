@@ -1,0 +1,19 @@
+Tratamento centralizado.
+
+Exemplo:
+
+AppError
+throw new AppError(
+    "Produto já existe",
+    409
+)
+
+Middleware global:
+
+errorHandler
+
+retorna:
+
+{
+  "message": "Produto já existe"
+}

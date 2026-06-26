@@ -1,0 +1,17 @@
+Validação de entrada.
+
+Sugiro usar Zod.
+
+Exemplo:
+
+createProductSchema
+{
+    name: z.string(),
+    salePrice: z.number()
+}
+
+Isso evita:
+
+if (!name)
+
+espalhado pelo sistema.

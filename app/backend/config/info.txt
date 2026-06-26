@@ -1,0 +1,13 @@
+Configurações da aplicação.
+
+JWT:
+
+jwt.ts
+
+Banco:
+
+database.ts
+
+Variáveis de ambiente:
+
+env.ts

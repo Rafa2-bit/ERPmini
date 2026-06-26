@@ -1,0 +1,25 @@
+Responsáveis por conversar com o banco.
+
+Exemplo:
+
+class ProductRepository {
+
+    async create(data) {
+        return prisma.product.create({
+            data
+        })
+    }
+
+}
+
+Repository:
+
+✅ faz SELECT;
+
+✅ INSERT;
+
+✅ UPDATE;
+
+✅ DELETE.
+
+Ele não sabe nada sobre HTTP.

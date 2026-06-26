@@ -1,0 +1,11 @@
+Mapeia as rotas.
+
+router.post(
+    "/products",
+    authMiddleware,
+    productController.create
+);
+
+Função:
+
+Associar URL → Controller.
